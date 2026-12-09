@@ -195,6 +195,7 @@ const MODES = [
 ];
 
 const PACING = {
+  burst: { label: 'Burst (1–3s between visitors)', range: [1_000, 3_000] },
   quick: { label: 'Quick (10–30s between visitors)', range: [10_000, 30_000] },
   hour: { label: 'Spread over ~1 hour', range: [3 * 60_000, 8 * 60_000] },
   day: { label: 'Spread over most of a day', range: [20 * 60_000, 60 * 60_000] },

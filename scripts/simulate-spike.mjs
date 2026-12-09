@@ -4,7 +4,7 @@
 // genuine-looking traffic — no app code changes, no synthetic API calls.
 //
 // Usage:
-//   node scripts/simulate-spike.mjs [--visitors 50] [--pacing quick|hour|day]
+//   node scripts/simulate-spike.mjs [--visitors 50] [--pacing burst|quick|hour|day]
 //     [--mode happy|frustrated] [--url https://darrenhuggins.github.io/novus-crm-demo/]
 //     [--headed]
 //
@@ -32,6 +32,7 @@ const HEADED = Boolean(args.headed);
 
 const MODE_LABEL = MODE === 'frustrated' ? 'Frustrated Session' : 'Realistic Session';
 const PACING_LABEL = {
+  burst: 'Burst (1–3s between visitors)',
   quick: 'Quick (10–30s between visitors)',
   hour: 'Spread over ~1 hour',
   day: 'Spread over most of a day',
